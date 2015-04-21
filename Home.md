@@ -1,4 +1,4 @@
-# Welcome to the cfdpost_auto wiki!
+### Welcome to the cfdpost_auto wiki!
 
 This program is written in Python 2.7, using Notepad ++ and Sublime Text 2, on a Windows 7 X64 OS. 
 
